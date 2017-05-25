@@ -8,7 +8,7 @@
  본 프로젝트에는 다양한 파이썬 라이브러리가 사용되었다.
 
   * tesserocr
-    **[https://github.com/sirfz/tesserocr](https://github.com/sirfz/tesserocr) 
+    ** [https://github.com/sirfz/tesserocr](https://github.com/sirfz/tesserocr) 
   * Image
   * mtranslate
 
