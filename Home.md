@@ -9,10 +9,13 @@
 
   * tesserocr<br>
     [https://github.com/sirfz/tesserocr](https://github.com/sirfz/tesserocr) <br>
-
+      
+     `$ apt-get install tesseract-ocr libtesseract-dev libleptonica-dev`<br>
+     `$ pip install tesserocr`<br>
+     `$ CPPFLAGS=-I/usr/local/include pip install tesserocr`
   * mtranslate<br>
     [https://github.com/mouuff/mtranslate](https://github.com/mouuff/mtranslate)<br>
-
+      `$ pip install mtranslate`
 
 
 
